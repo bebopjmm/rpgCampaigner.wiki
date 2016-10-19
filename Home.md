@@ -1,0 +1,3 @@
+# Welcome to the rpgCampaigner wiki!
+
+The primary mission of rpgCampaigner is ...
